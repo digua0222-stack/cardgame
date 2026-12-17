@@ -1,0 +1,136 @@
+{
+  "portrait": [
+    1177,
+    1336
+  ],
+  "atlas": [
+    2496,
+    1664
+  ],
+  "size": [
+    208,
+    208
+  ],
+  "framesPerDirection": 12,
+  "cycle_ms": 600,
+  "stage": [
+    1200,
+    1040,
+    12
+  ],
+  "directions": {
+    "N": {
+      "bounds": [
+        71,
+        26,
+        159,
+        174
+      ],
+      "pixels": [
+        5117,
+        5418
+      ],
+      "maxAnchorStep": 9,
+      "isolated": []
+    },
+    "NE": {
+      "bounds": [
+        54,
+        38,
+        189,
+        173
+      ],
+      "pixels": [
+        5375,
+        6089
+      ],
+      "maxAnchorStep": 8.94,
+      "isolated": []
+    },
+    "E": {
+      "bounds": [
+        28,
+        40,
+        200,
+        152
+      ],
+      "pixels": [
+        5872,
+        6512
+      ],
+      "maxAnchorStep": 7.21,
+      "isolated": []
+    },
+    "SE": {
+      "bounds": [
+        27,
+        31,
+        171,
+        168
+      ],
+      "pixels": [
+        5016,
+        5573
+      ],
+      "maxAnchorStep": 6.4,
+      "isolated": []
+    },
+    "S": {
+      "bounds": [
+        49,
+        27,
+        151,
+        167
+      ],
+      "pixels": [
+        5144,
+        5464
+      ],
+      "maxAnchorStep": 6.08,
+      "isolated": []
+    },
+    "SW": {
+      "bounds": [
+        19,
+        34,
+        152,
+        163
+      ],
+      "pixels": [
+        5191,
+        5422
+      ],
+      "maxAnchorStep": 6.71,
+      "isolated": []
+    },
+    "W": {
+      "bounds": [
+        5,
+        42,
+        177,
+        152
+      ],
+      "pixels": [
+        5901,
+        6590
+      ],
+      "maxAnchorStep": 7.21,
+      "isolated": []
+    },
+    "NW": {
+      "bounds": [
+        23,
+        38,
+        182,
+        161
+      ],
+      "pixels": [
+        5592,
+        5958
+      ],
+      "maxAnchorStep": 8.06,
+      "isolated": []
+    }
+  },
+  "decodedMatch": 96
+}

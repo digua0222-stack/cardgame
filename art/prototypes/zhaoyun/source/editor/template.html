@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>赵云 · 八向奔跑挂点编辑器</title>
+<style>/* CSS */</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 17 17 4l13 13-13 13zM17 0v10m0 14v10M0 17h10m14 0h10"/><rect x="14" y="14" width="6" height="6" fill="currentColor"/></svg>
+  <h1>赵云<span>八向奔跑 · 挂点编辑</span></h1></div>
+  <div class="row filebar">
+    <button id="open">导入挂点</button><input id="file" type="file" accept=".json,application/json" hidden>
+    <button id="save">保存 JSON</button>
+    <button id="single">导出当前 GIF</button>
+    <button id="batch" class="primary">导出八向 ZIP ↓</button>
+  </div>
+</header>
+<main>
+  <aside class="directions panel">
+    <nav id="dirs" aria-label="八个方向"></nav>
+  </aside>
+  <section class="center panel">
+    <div class="toolbar row">
+      <div class="row"><button id="undo" title="撤销 Ctrl + Z" aria-label="撤销">↶</button><button id="redo" title="重做 Ctrl + Y" aria-label="重做">↷</button>
+      <button id="before" aria-pressed="false">对照原稿</button></div>
+      <div class="row">
+        <select id="markers" aria-label="显示挂点"><option value="all">全部挂点</option><option value="linked">关联挂点</option><option value="none">隐藏挂点</option></select>
+        <select id="zoom" aria-label="画布缩放"><option value="0">适应</option><option value="3">3×</option><option value="4">4×</option><option value="6">6×</option><option value="8">8×</option></select>
+      </div>
+    </div>
+    <div class="stage" id="stage">
+      <canvas id="view" tabindex="0" aria-label="拖动挂点，或用方向键微调，按住 Shift 一次移动 5 像素"></canvas>
+      <div id="label"></div><div id="tip" hidden></div><div id="issue" role="alert" hidden></div>
+      <div id="hint">拖动挂点调整 · 拖空白平移 · 滚轮缩放</div>
+    </div>
+    <div class="playbar row">
+      <div class="row"><button id="prev" title="上一帧" aria-label="上一帧">◂</button><button id="play" class="play">▶ 播放</button><button id="next" title="下一帧" aria-label="下一帧">▸</button>
+      <output id="frame"></output></div>
+      <div class="row"><select id="rate" aria-label="播放速度" title="原速每秒 20 帧"><option value="1">1 倍速</option><option value="0.5">0.5 倍速</option><option value="0.25">0.25 倍速</option></select></div>
+    </div>
+  </section>
+  <section class="sheet panel" id="sheet" aria-label="12 帧预览">
+    <div class="caption">
+      <b>12 帧预览<span id="sheetPart"></span></b>
+      <div class="legend" id="legend"><span>所选</span><span>跟随</span><span>固定</span></div>
+    </div>
+    <div id="timeline" role="group" aria-label="奔跑序列帧"></div>
+  </section>
+  <aside class="inspector panel">
+    <div class="caption"><b>挂点属性</b><small id="count"></small></div>
+    <div class="fields">
+      <div class="row between"><label for="part">部件</label><small id="parent"></small></div>
+      <select id="part" aria-label="部件挂点"></select>
+      <label class="scope row between" title="勾选后同步调整本方向 12 帧，取消勾选只改当前帧。两种模式都显示全部 12 帧。">
+        <span class="row"><input type="checkbox" id="linkFrames" autocomplete="off">本方向 12 帧联动</span>
+        <strong id="scopeHint"></strong>
+      </label>
+      <div class="row between"><label>挂点坐标</label><small>逻辑像素 px</small></div>
+      <div class="coords">
+        <label>X <input id="x" type="number" step="1" min="0" max="207" aria-label="X 坐标"></label>
+        <label>Y <input id="y" type="number" step="1" min="0" max="207" aria-label="Y 坐标"></label>
+      </div>
+      <div class="row between details"><small id="base"></small><output id="delta"></output></div>
+      <div class="nudges" aria-label="微调一个像素">
+        <button data-move="-1,0" title="左移 1 像素">←</button><button data-move="0,-1" title="上移 1 像素">↑</button><button data-move="0,1" title="下移 1 像素">↓</button><button data-move="1,0" title="右移 1 像素">→</button>
+      </div>
+      <label class="follow"><input type="checkbox" id="follow" checked>子部件跟随</label>
+      <p id="explain"></p>
+      <div class="reset"><button id="reset">还原所选</button><button id="resetFrame">还原本帧</button></div>
+    </div>
+    <div class="foot"><span id="status" role="status"></span><small>空格播放或暂停 · 方向键微调<br>按住 Shift 每次移动 5 像素</small></div>
+  </aside>
+</main>
+<footer><span>上方为北 · X 向右 · Y 向下 · 单帧 208 × 208 px</span><span>导出透明 GIF 416 × 416 px · 不含挂点标记</span></footer>
+<div id="toast" role="status" hidden></div>
+<script>/* ENGINE */</script>
+<script>/* EDITOR */</script>
+</body></html>

@@ -1,0 +1,2182 @@
+{
+  "texture": "run-eight.png",
+  "tile": [
+    208,
+    208
+  ],
+  "origin": [
+    104,
+    144
+  ],
+  "camera": {
+    "projection": "orthographic",
+    "down_angle_degrees": 45
+  },
+  "sample_fps": 20,
+  "cycle_ms": 600,
+  "loop": true,
+  "coordinates": "Logical pixels from tile top left. +x right, +y down. Origin is the ground point under the runner. Compass rows begin north and rotate clockwise. Spear is held in the anatomical right hand. Grip can be occluded.",
+  "gif_scale": 2,
+  "directions": {
+    "N": {
+      "name": "北",
+      "gif": "run/N.gif",
+      "run": [
+        {
+          "rect": [
+            0,
+            0,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            131,
+            117
+          ],
+          "tip": [
+            141,
+            46
+          ],
+          "butt": [
+            124,
+            172
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            208,
+            0,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            132,
+            117
+          ],
+          "tip": [
+            142,
+            46
+          ],
+          "butt": [
+            124,
+            173
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            416,
+            0,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            131,
+            112
+          ],
+          "tip": [
+            141,
+            42
+          ],
+          "butt": [
+            124,
+            167
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            624,
+            0,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            131,
+            105
+          ],
+          "tip": [
+            140,
+            36
+          ],
+          "butt": [
+            124,
+            158
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            832,
+            0,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            130,
+            97
+          ],
+          "tip": [
+            138,
+            30
+          ],
+          "butt": [
+            124,
+            150
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1040,
+            0,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            129,
+            94
+          ],
+          "tip": [
+            136,
+            27
+          ],
+          "butt": [
+            124,
+            147
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1248,
+            0,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            129,
+            95
+          ],
+          "tip": [
+            135,
+            29
+          ],
+          "butt": [
+            124,
+            147
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1456,
+            0,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            128,
+            99
+          ],
+          "tip": [
+            134,
+            34
+          ],
+          "butt": [
+            124,
+            149
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1664,
+            0,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            129,
+            102
+          ],
+          "tip": [
+            134,
+            39
+          ],
+          "butt": [
+            124,
+            152
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1872,
+            0,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            129,
+            105
+          ],
+          "tip": [
+            136,
+            42
+          ],
+          "butt": [
+            124,
+            155
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            2080,
+            0,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            130,
+            109
+          ],
+          "tip": [
+            137,
+            43
+          ],
+          "butt": [
+            124,
+            160
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            2288,
+            0,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            131,
+            113
+          ],
+          "tip": [
+            139,
+            44
+          ],
+          "butt": [
+            124,
+            167
+          ],
+          "support": "air"
+        }
+      ]
+    },
+    "NE": {
+      "name": "东北",
+      "gif": "run/NE.gif",
+      "run": [
+        {
+          "rect": [
+            0,
+            208,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            116,
+            128
+          ],
+          "tip": [
+            176,
+            75
+          ],
+          "butt": [
+            69,
+            170
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            208,
+            208,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            118,
+            129
+          ],
+          "tip": [
+            178,
+            76
+          ],
+          "butt": [
+            70,
+            171
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            416,
+            208,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            120,
+            125
+          ],
+          "tip": [
+            181,
+            73
+          ],
+          "butt": [
+            73,
+            166
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            624,
+            208,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            124,
+            119
+          ],
+          "tip": [
+            184,
+            68
+          ],
+          "butt": [
+            77,
+            158
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            832,
+            208,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            127,
+            112
+          ],
+          "tip": [
+            186,
+            62
+          ],
+          "butt": [
+            81,
+            151
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1040,
+            208,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            129,
+            109
+          ],
+          "tip": [
+            188,
+            59
+          ],
+          "butt": [
+            84,
+            148
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1248,
+            208,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            130,
+            110
+          ],
+          "tip": [
+            187,
+            60
+          ],
+          "butt": [
+            85,
+            149
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1456,
+            208,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            129,
+            113
+          ],
+          "tip": [
+            186,
+            65
+          ],
+          "butt": [
+            84,
+            151
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1664,
+            208,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            126,
+            116
+          ],
+          "tip": [
+            183,
+            69
+          ],
+          "butt": [
+            81,
+            152
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1872,
+            208,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            122,
+            118
+          ],
+          "tip": [
+            180,
+            71
+          ],
+          "butt": [
+            77,
+            155
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            2080,
+            208,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            119,
+            121
+          ],
+          "tip": [
+            177,
+            72
+          ],
+          "butt": [
+            73,
+            159
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            2288,
+            208,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            117,
+            125
+          ],
+          "tip": [
+            176,
+            74
+          ],
+          "butt": [
+            70,
+            165
+          ],
+          "support": "air"
+        }
+      ]
+    },
+    "E": {
+      "name": "东",
+      "gif": "run/E.gif",
+      "run": [
+        {
+          "rect": [
+            0,
+            416,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            94,
+            129
+          ],
+          "tip": [
+            177,
+            112
+          ],
+          "butt": [
+            29,
+            142
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            208,
+            416,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            96,
+            131
+          ],
+          "tip": [
+            179,
+            114
+          ],
+          "butt": [
+            31,
+            144
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            416,
+            416,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            100,
+            129
+          ],
+          "tip": [
+            183,
+            113
+          ],
+          "butt": [
+            35,
+            141
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            624,
+            416,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            105,
+            125
+          ],
+          "tip": [
+            188,
+            110
+          ],
+          "butt": [
+            40,
+            136
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            832,
+            416,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            111,
+            121
+          ],
+          "tip": [
+            194,
+            106
+          ],
+          "butt": [
+            46,
+            132
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1040,
+            416,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            115,
+            120
+          ],
+          "tip": [
+            198,
+            105
+          ],
+          "butt": [
+            50,
+            131
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1248,
+            416,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            116,
+            121
+          ],
+          "tip": [
+            199,
+            107
+          ],
+          "butt": [
+            51,
+            132
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1456,
+            416,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            114,
+            123
+          ],
+          "tip": [
+            197,
+            111
+          ],
+          "butt": [
+            49,
+            133
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1664,
+            416,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            110,
+            124
+          ],
+          "tip": [
+            193,
+            112
+          ],
+          "butt": [
+            45,
+            133
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1872,
+            416,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            105,
+            124
+          ],
+          "tip": [
+            188,
+            112
+          ],
+          "butt": [
+            40,
+            132
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            2080,
+            416,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            99,
+            124
+          ],
+          "tip": [
+            182,
+            111
+          ],
+          "butt": [
+            34,
+            134
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            2288,
+            416,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            95,
+            126
+          ],
+          "tip": [
+            178,
+            111
+          ],
+          "butt": [
+            30,
+            138
+          ],
+          "support": "air"
+        }
+      ]
+    },
+    "SE": {
+      "name": "东南",
+      "gif": "run/SE.gif",
+      "run": [
+        {
+          "rect": [
+            0,
+            624,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            82,
+            121
+          ],
+          "tip": [
+            150,
+            144
+          ],
+          "butt": [
+            29,
+            103
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            208,
+            624,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            83,
+            124
+          ],
+          "tip": [
+            151,
+            146
+          ],
+          "butt": [
+            30,
+            106
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            416,
+            624,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            86,
+            124
+          ],
+          "tip": [
+            154,
+            148
+          ],
+          "butt": [
+            33,
+            105
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            624,
+            624,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            90,
+            123
+          ],
+          "tip": [
+            158,
+            148
+          ],
+          "butt": [
+            37,
+            103
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            832,
+            624,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            95,
+            122
+          ],
+          "tip": [
+            164,
+            147
+          ],
+          "butt": [
+            41,
+            102
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1040,
+            624,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            98,
+            123
+          ],
+          "tip": [
+            168,
+            148
+          ],
+          "butt": [
+            43,
+            103
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1248,
+            624,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            99,
+            125
+          ],
+          "tip": [
+            170,
+            151
+          ],
+          "butt": [
+            44,
+            105
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1456,
+            624,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            98,
+            126
+          ],
+          "tip": [
+            169,
+            154
+          ],
+          "butt": [
+            43,
+            105
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1664,
+            624,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            95,
+            125
+          ],
+          "tip": [
+            166,
+            153
+          ],
+          "butt": [
+            40,
+            103
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1872,
+            624,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            91,
+            122
+          ],
+          "tip": [
+            161,
+            150
+          ],
+          "butt": [
+            36,
+            99
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            2080,
+            624,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            87,
+            119
+          ],
+          "tip": [
+            156,
+            146
+          ],
+          "butt": [
+            32,
+            98
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            2288,
+            624,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            83,
+            119
+          ],
+          "tip": [
+            152,
+            143
+          ],
+          "butt": [
+            29,
+            100
+          ],
+          "support": "air"
+        }
+      ]
+    },
+    "S": {
+      "name": "南",
+      "gif": "run/S.gif",
+      "run": [
+        {
+          "rect": [
+            0,
+            832,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            77,
+            102
+          ],
+          "tip": [
+            67,
+            149
+          ],
+          "butt": [
+            84,
+            66
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            208,
+            832,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            76,
+            105
+          ],
+          "tip": [
+            66,
+            151
+          ],
+          "butt": [
+            84,
+            69
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            416,
+            832,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            77,
+            106
+          ],
+          "tip": [
+            67,
+            154
+          ],
+          "butt": [
+            84,
+            69
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            624,
+            832,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            77,
+            107
+          ],
+          "tip": [
+            68,
+            156
+          ],
+          "butt": [
+            84,
+            68
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            832,
+            832,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            78,
+            107
+          ],
+          "tip": [
+            70,
+            157
+          ],
+          "butt": [
+            84,
+            68
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1040,
+            832,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            79,
+            109
+          ],
+          "tip": [
+            72,
+            160
+          ],
+          "butt": [
+            84,
+            70
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1248,
+            832,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            79,
+            112
+          ],
+          "tip": [
+            73,
+            163
+          ],
+          "butt": [
+            84,
+            72
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1456,
+            832,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            80,
+            113
+          ],
+          "tip": [
+            74,
+            166
+          ],
+          "butt": [
+            84,
+            72
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1664,
+            832,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            79,
+            111
+          ],
+          "tip": [
+            74,
+            165
+          ],
+          "butt": [
+            84,
+            68
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1872,
+            832,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            79,
+            106
+          ],
+          "tip": [
+            72,
+            160
+          ],
+          "butt": [
+            84,
+            64
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            2080,
+            832,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            78,
+            102
+          ],
+          "tip": [
+            71,
+            154
+          ],
+          "butt": [
+            84,
+            61
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            2288,
+            832,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            77,
+            101
+          ],
+          "tip": [
+            69,
+            150
+          ],
+          "butt": [
+            84,
+            63
+          ],
+          "support": "air"
+        }
+      ]
+    },
+    "SW": {
+      "name": "西南",
+      "gif": "run/SW.gif",
+      "run": [
+        {
+          "rect": [
+            0,
+            1040,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            92,
+            91
+          ],
+          "tip": [
+            32,
+            119
+          ],
+          "butt": [
+            139,
+            69
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            208,
+            1040,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            90,
+            93
+          ],
+          "tip": [
+            30,
+            121
+          ],
+          "butt": [
+            138,
+            71
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            416,
+            1040,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            88,
+            94
+          ],
+          "tip": [
+            27,
+            123
+          ],
+          "butt": [
+            135,
+            71
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            624,
+            1040,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            84,
+            93
+          ],
+          "tip": [
+            24,
+            124
+          ],
+          "butt": [
+            131,
+            69
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            832,
+            1040,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            81,
+            92
+          ],
+          "tip": [
+            22,
+            125
+          ],
+          "butt": [
+            127,
+            67
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1040,
+            1040,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            79,
+            94
+          ],
+          "tip": [
+            20,
+            128
+          ],
+          "butt": [
+            124,
+            68
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1248,
+            1040,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            78,
+            97
+          ],
+          "tip": [
+            21,
+            132
+          ],
+          "butt": [
+            123,
+            70
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1456,
+            1040,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            79,
+            99
+          ],
+          "tip": [
+            22,
+            136
+          ],
+          "butt": [
+            124,
+            70
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1664,
+            1040,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            82,
+            97
+          ],
+          "tip": [
+            25,
+            135
+          ],
+          "butt": [
+            127,
+            68
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1872,
+            1040,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            86,
+            94
+          ],
+          "tip": [
+            28,
+            131
+          ],
+          "butt": [
+            131,
+            64
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            2080,
+            1040,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            89,
+            90
+          ],
+          "tip": [
+            31,
+            125
+          ],
+          "butt": [
+            135,
+            63
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            2288,
+            1040,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            91,
+            89
+          ],
+          "tip": [
+            32,
+            120
+          ],
+          "butt": [
+            138,
+            65
+          ],
+          "support": "air"
+        }
+      ]
+    },
+    "W": {
+      "name": "西",
+      "gif": "run/W.gif",
+      "run": [
+        {
+          "rect": [
+            0,
+            1248,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            111,
+            90
+          ],
+          "tip": [
+            28,
+            71
+          ],
+          "butt": [
+            176,
+            105
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            208,
+            1248,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            109,
+            92
+          ],
+          "tip": [
+            26,
+            72
+          ],
+          "butt": [
+            174,
+            107
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            416,
+            1248,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            105,
+            90
+          ],
+          "tip": [
+            22,
+            72
+          ],
+          "butt": [
+            170,
+            104
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            624,
+            1248,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            100,
+            87
+          ],
+          "tip": [
+            17,
+            70
+          ],
+          "butt": [
+            165,
+            99
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            832,
+            1248,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            94,
+            84
+          ],
+          "tip": [
+            11,
+            69
+          ],
+          "butt": [
+            159,
+            95
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1040,
+            1248,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            90,
+            84
+          ],
+          "tip": [
+            7,
+            71
+          ],
+          "butt": [
+            155,
+            94
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1248,
+            1248,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            89,
+            86
+          ],
+          "tip": [
+            6,
+            74
+          ],
+          "butt": [
+            154,
+            95
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1456,
+            1248,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            91,
+            89
+          ],
+          "tip": [
+            8,
+            79
+          ],
+          "butt": [
+            156,
+            97
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1664,
+            1248,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            95,
+            89
+          ],
+          "tip": [
+            12,
+            81
+          ],
+          "butt": [
+            160,
+            96
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1872,
+            1248,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            100,
+            88
+          ],
+          "tip": [
+            17,
+            79
+          ],
+          "butt": [
+            165,
+            95
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            2080,
+            1248,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            106,
+            87
+          ],
+          "tip": [
+            23,
+            75
+          ],
+          "butt": [
+            171,
+            97
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            2288,
+            1248,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            110,
+            88
+          ],
+          "tip": [
+            27,
+            72
+          ],
+          "butt": [
+            175,
+            101
+          ],
+          "support": "air"
+        }
+      ]
+    },
+    "NW": {
+      "name": "西北",
+      "gif": "run/NW.gif",
+      "run": [
+        {
+          "rect": [
+            0,
+            1456,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            120,
+            98
+          ],
+          "tip": [
+            44,
+            51
+          ],
+          "butt": [
+            180,
+            135
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            208,
+            1456,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            119,
+            99
+          ],
+          "tip": [
+            43,
+            52
+          ],
+          "butt": [
+            178,
+            136
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            416,
+            1456,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            116,
+            95
+          ],
+          "tip": [
+            40,
+            49
+          ],
+          "butt": [
+            175,
+            131
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            624,
+            1456,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            111,
+            89
+          ],
+          "tip": [
+            35,
+            45
+          ],
+          "butt": [
+            171,
+            124
+          ],
+          "support": "right"
+        },
+        {
+          "rect": [
+            832,
+            1456,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            107,
+            83
+          ],
+          "tip": [
+            30,
+            40
+          ],
+          "butt": [
+            168,
+            117
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1040,
+            1456,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            104,
+            81
+          ],
+          "tip": [
+            26,
+            40
+          ],
+          "butt": [
+            165,
+            114
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            1248,
+            1456,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            102,
+            83
+          ],
+          "tip": [
+            24,
+            42
+          ],
+          "butt": [
+            164,
+            114
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1456,
+            1456,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            103,
+            86
+          ],
+          "tip": [
+            24,
+            48
+          ],
+          "butt": [
+            165,
+            116
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1664,
+            1456,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            106,
+            89
+          ],
+          "tip": [
+            27,
+            51
+          ],
+          "butt": [
+            168,
+            118
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            1872,
+            1456,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            111,
+            91
+          ],
+          "tip": [
+            32,
+            53
+          ],
+          "butt": [
+            172,
+            120
+          ],
+          "support": "left"
+        },
+        {
+          "rect": [
+            2080,
+            1456,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            115,
+            92
+          ],
+          "tip": [
+            37,
+            52
+          ],
+          "butt": [
+            176,
+            124
+          ],
+          "support": "air"
+        },
+        {
+          "rect": [
+            2288,
+            1456,
+            208,
+            208
+          ],
+          "duration_ms": 50,
+          "right_hand": [
+            118,
+            96
+          ],
+          "tip": [
+            42,
+            51
+          ],
+          "butt": [
+            179,
+            130
+          ],
+          "support": "air"
+        }
+      ]
+    }
+  }
+}

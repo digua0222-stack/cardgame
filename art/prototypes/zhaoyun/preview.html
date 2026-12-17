@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>赵云 · 持枪奔跑 · 原稿</title>
+<style>
+:root{color-scheme:dark;--gold:#f4d08a;--line:#344463;--ink:#ecf2ff;--dim:#a4b7d4}
+*{box-sizing:border-box}
+body{margin:0;background:#0d1424;color:var(--ink);font:15px/1.5 "Microsoft YaHei",system-ui,sans-serif}
+main{max-width:1190px;margin:auto;padding:clamp(16px,3vw,42px)}
+header,.bar,.controls,.actions,nav,.mode{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.bar,.controls{justify-content:space-between}
+header{margin:0 0 20px}h1{font:600 38px/1.25 SimSun,serif;letter-spacing:.15em;margin:0}
+h1 small{font:400 17px "Microsoft YaHei",sans-serif;color:var(--gold);letter-spacing:.15em;margin-left:14px;vertical-align:middle}
+a{color:var(--gold);font-size:14px;text-decoration:none}a:hover{text-decoration:underline}
+nav{gap:22px}article{display:grid;grid-template-columns: .84fr 1.16fr;gap:22px}
+section{border:1px solid var(--line);background:#111e33;min-width:0;display:flex;flex-direction:column}
+.bar{padding:14px 20px;border-bottom:1px solid var(--line);min-height:62px}strong{font-size:16px;font-weight:500}
+small,footer{color:var(--dim);font-size:13px}
+.portrait,.field{display:grid;place-items:center;position:relative;background:radial-gradient(ellipse at center,#31496b 0%,#182a46 52%,#101b2f 100%);overflow:hidden;isolation:isolate;flex:1}
+.portrait img{position:absolute;width:96%;height:96%;object-fit:contain}
+.portrait:before{content:'';width:80%;aspect-ratio:1;border:1px solid #b2a07055;border-radius:50%;box-shadow:0 0 0 8px #10162433,0 0 0 9px #d2b87f24}
+.field{container-type:inline-size;min-height:320px;height:clamp(330px,50vh,510px);flex:auto;background:radial-gradient(ellipse at center,#344964,#192940 70%,#14233b)}
+canvas{height:100%;width:100%;position:absolute;inset:0;image-rendering:pixelated}
+button,select{background:#182943;color:var(--ink);font:inherit;font-size:14px;border:1px solid #3a506e;border-radius:4px;padding:6px 11px;cursor:pointer;min-height:36px}
+button:hover,select:hover{border-color:var(--gold)}
+button:focus-visible, select:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button[aria-pressed=true],#play{background:var(--gold);border-color:var(--gold);color:#20283b}
+.controls{padding:14px 18px 0;gap:12px}.actions,.mode{gap:6px}output{font:14px ui-monospace,Consolas,monospace;color:var(--gold)}
+#compass{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;position:absolute;bottom:15px;right:15px;padding:4px}
+#compass button{min-height:32px;font-size:19px;line-height:1;padding:0;width:35px;background:#112039db}
+#compass [aria-pressed=true]{background:var(--gold)}
+#compass span{display:grid;place-items:center;color:var(--gold);font-size:18px}
+#track{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;padding:12px 18px 18px}
+#track button{min-height:24px;color:var(--dim);border-radius:2px;border:0;font:12px monospace;padding:0}
+#track button[aria-pressed=true]{color:#192940}
+footer{margin:16px 0;display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:810px){article{grid-template-columns:1fr}section:first-child{order:2}.portrait{min-height:440px}.field{min-height:370px}nav{gap:15px}h1{font-size:31px}#compass{bottom:3px;right:4px}.bar{padding:12px}.controls{padding:12px 12px 0}#track{padding:12px}#compass button{width:31px}}
+@container (max-width: 563px){
+#compass{grid-template-columns:repeat(8,1fr);bottom:3px;right:50%;transform:translateX(50%);gap:3px}
+#compass span{display:none}
+#compass button{width:30px;min-height:30px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><h1>赵云<small>持枪奔跑</small></h1><nav><a href="editor.html" id="edit" style="background:#f4d08a;color:#13233b;padding:6px 12px;border-radius:5px">编辑挂点</a><a href="eight-directions.gif">八向总览 ↗</a><a href="run-eight.png">序列帧图集 ↗</a><a href="atlas.json" download>下载帧数据</a></nav></header>
+<article>
+<section>
+<div class="bar"><strong>角色立绘</strong><a href="zhaoyun.png" download>下载透明 PNG ↓</a></div>
+<div class="portrait"><img src="zhaoyun.png" alt="赵云束高马尾，身穿银甲，手执红缨长枪"></div>
+</section>
+<section>
+<div class="bar"><strong title="原始奔跑动画" id="direction">东南</strong><a id="download" href="run/SE.gif" download>下载原版 GIF ↓</a></div>
+<div class="field">
+<canvas aria-label="赵云奔跑动作"></canvas>
+<div id="compass" role="group" aria-label="选择方向"></div>
+</div>
+<div class="controls">
+<div class="actions"><button id="prev" aria-label="上一帧" title="上一帧">◂</button><button id="play">暂停</button><button id="next" aria-label="下一帧" title="下一帧">▸</button>
+<output id="counter">01 / 12</output></div>
+<div class="mode"><select aria-label="播放速度" id="speed"><option value="1">1 倍速</option><option value=".5">0.5 倍速</option><option value=".25">0.25 倍速</option></select>
+<button id="ground" aria-pressed="true">移动地面</button></div></div>
+<div id="track" role="group" aria-label="跳至单帧"></div>
+</section>
+</article>
+<footer><span>方向键可组合转向，空格键暂停或继续。点击帧号可查看单帧。</span><span>45° 俯视 · 208 × 208 px · 20 FPS · 600 ms</span></footer>
+</main>
+<script>
+const $=s=>document.querySelector(s),canvas=$('canvas'),g=canvas.getContext('2d'),tex=new Image()
+const ids=['N','NE','E','SE','S','SW','W','NW'],names=['北','东北','东','东南','南','西南','西','西北'],arrows='↑↗→↘↓↙←↖'
+let d=3,frame=0,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,moving=true,time=0,clock=0,x=0,y=0
+const pad=i=>String(i+1).padStart(2,'0'),phase=[],buttons=[]
+for(let j of [7,0,1,6,-1,2,5,4,3]){
+ if(j<0){$('#compass').insertAdjacentHTML('beforeend','<span>◆</span>');continue}
+ let b=document.createElement('button')
+ b.textContent=arrows[j];b.title=names[j];b.setAttribute('aria-label',names[j]);b.onclick=()=>change(j)
+ $('#compass').append(b);buttons[j]=b
+}
+for(let j=0;j<12;j++){
+ let b=document.createElement('button');b.textContent=pad(j);b.onclick=()=>seek(j)
+ $('#track').append(b);phase.push(b)
+}
+function change(j){
+ d=j;$('#direction').textContent=names[j]+'  '+arrows[j];$('#download').href='run/'+ids[j]+'.gif'
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===d));paint()
+}
+function advance(i){
+ frame=(i+12)%12;$('#counter').value=pad(frame)+' / 12'
+ phase.forEach((b,i)=>b.setAttribute('aria-pressed',i===frame))
+}
+function toggle(v){playing=v;$('#play').textContent=v?'暂停':'播放'}
+function seek(j){toggle(false);time=0;advance(j);paint()}
+$('#play').onclick=()=>toggle(!playing);$('#prev').onclick=()=>seek(frame-1);$('#next').onclick=()=>seek(frame+1)
+$('#ground').onclick=e=>{moving=!moving;e.currentTarget.setAttribute('aria-pressed',moving);paint()}
+const held=new Set()
+onkeydown=e=>{
+ if(e.code==='Space'&& !['SELECT','A'].includes(e.target.tagName)){e.preventDefault();if(!e.repeat)toggle(!playing)}
+ if(!e.key.startsWith('Arrow') || e.target.tagName==='SELECT')return
+ e.preventDefault();held.add(e.key)
+ let u=held.has('ArrowRight')-held.has('ArrowLeft'),v=held.has('ArrowDown')-held.has('ArrowUp')
+ if(u||v)change((Math.round(Math.atan2(u,-v)*4/Math.PI)+8)%8)
+}
+onkeyup=e=>held.delete(e.key);onblur=()=>held.clear()
+function paint(){
+ $('#edit').href='editor.html?dir='+ids[d]+'&frame='+(frame+1)
+ let w=canvas.width,h=canvas.height,usable=h-(w<=563?42:0),mag=Math.max(1,Math.min(Math.floor((w-14)/198),Math.floor((usable-8)/151)))
+ const cx=Math.max(mag*100+3,Math.round(w/2)-(mag===3&&w<680?17:0)),cy=Math.round(usable/2+44*mag)
+ g.clearRect(0,0,w,h)
+ if(moving){
+ g.beginPath()
+ const a=46*mag,b=a*Math.SQRT1_2
+ for(let s of [-1,1]){
+ let start=(x*mag+s*y*mag/Math.SQRT1_2)%a
+ for(let u=start-2*h;u<w+2*h;u+=a){g.moveTo(u,0);g.lineTo(u+s*h*a/b,h)}
+ }
+ g.strokeStyle='rgba(130,173,214,.13)';g.lineWidth=1;g.stroke()
+ }
+ g.beginPath();g.ellipse(cx,cy,mag*(frame%6>3?23:26),7*mag,0,0,2*Math.PI)
+ g.fillStyle='rgba(4,11,29,.54)';g.fill()
+ g.imageSmoothingEnabled=false
+ if(tex.naturalWidth)g.drawImage(tex,frame*208,d*208,208,208,cx-104*mag,cy-144*mag,208*mag,208*mag)
+}
+function tick(now){
+ let delta=Math.min(now-clock,100)*Number($('#speed').value);clock=now
+ if(playing && tex.naturalWidth){
+ time+=delta
+ if(time>=50){advance(frame+Math.floor(time/50));time%=50}
+ if(moving){x-=Math.sin(d*Math.PI/4)*delta*.2;y+=Math.cos(d*Math.PI/4)*Math.SQRT1_2*delta*.2}
+ paint()
+ }
+ requestAnimationFrame(tick)
+}
+new ResizeObserver(()=>{canvas.width=canvas.clientWidth;canvas.height=canvas.clientHeight;paint()}).observe(canvas)
+tex.onload=paint;tex.onerror=()=>{$('#direction').textContent='请将图集与本页放在同一目录'}
+tex.src='run-eight.png';change(d);advance(0);toggle(playing);requestAnimationFrame(tick)
+</script>
+</body>
+</html>
